@@ -1,0 +1,1 @@
+To keep my diff to one line, I installed an 8-byte trim helper whose transitive chain pulled in 240 packages and Chromium.
